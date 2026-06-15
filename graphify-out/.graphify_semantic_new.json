@@ -1,0 +1,2133 @@
+{
+  "nodes": [
+    {
+      "id": "agents_backup",
+      "label": "AGENTS.backup.md",
+      "file_type": "document",
+      "source_file": "AGENTS.backup.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents",
+      "label": "AGENTS.md",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "claude",
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "memory",
+      "label": "Project Memory",
+      "file_type": "document",
+      "source_file": "memory.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "posthog_setup_report",
+      "label": "PostHog Setup Report",
+      "file_type": "document",
+      "source_file": "posthog-setup-report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme",
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_architecture",
+      "label": "Architecture Document",
+      "file_type": "document",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_build_plan",
+      "label": "Build Plan Document",
+      "file_type": "document",
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_code_standards",
+      "label": "Code Standards Document",
+      "file_type": "document",
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_library_docs",
+      "label": "Library Documentation",
+      "file_type": "document",
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_progress_tracker",
+      "label": "Progress Tracker",
+      "file_type": "document",
+      "source_file": "context/progress-tracker.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_project_overview",
+      "label": "Project Overview",
+      "file_type": "document",
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_ui_registry",
+      "label": "UI Registry",
+      "file_type": "document",
+      "source_file": "context/ui-registry.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_ui_rules",
+      "label": "UI Rules Document",
+      "file_type": "document",
+      "source_file": "context/ui-rules.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "jobpilot",
+      "label": "JobPilot Application",
+      "file_type": "concept",
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "insforge_sdk",
+      "label": "InsForge SDK",
+      "file_type": "concept",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "posthog",
+      "label": "PostHog Analytics",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "nextjs16",
+      "label": "Next.js 16 App Router",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_css",
+      "label": "Tailwind CSS 3.4",
+      "file_type": "concept",
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "browserbase",
+      "label": "Browserbase Cloud Browser",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "stagehand",
+      "label": "Stagehand AI Browser Control",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "adzuna_api",
+      "label": "Adzuna Job Discovery API",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "gpt4o",
+      "label": "GPT-4o AI Model",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "react_pdf_renderer",
+      "label": "react-pdf/renderer",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter API Provider",
+      "file_type": "concept",
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "type_script",
+      "label": "TypeScript Strict Mode",
+      "file_type": "concept",
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "insforge_client_pattern",
+      "label": "InsForge Client Pattern",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "browserbase_session_pattern",
+      "label": "Browserbase Session Pattern",
+      "file_type": "concept",
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "company_research_pattern",
+      "label": "Company Research Pattern",
+      "file_type": "concept",
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "job_discovery_pattern",
+      "label": "Job Discovery Pattern",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "server_action_pattern",
+      "label": "Server Action Pattern",
+      "file_type": "concept",
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "api_route_pattern",
+      "label": "API Route Handler Pattern",
+      "file_type": "concept",
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agent_code_pattern",
+      "label": "Agent Code Pattern",
+      "file_type": "concept",
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "build_phases",
+      "label": "Build Phases",
+      "file_type": "concept",
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "profiles_table",
+      "label": "Profiles Database Table",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "jobs_table",
+      "label": "Jobs Database Table",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agent_runs_table",
+      "label": "Agent Runs Database Table",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agent_logs_table",
+      "label": "Agent Logs Database Table",
+      "file_type": "concept",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "auth_cookie_pattern",
+      "label": "InsForge Auth Cookie Pattern",
+      "file_type": "rationale",
+      "source_file": "memory.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "ui_first_build_principle",
+      "label": "UI-First Build Principle",
+      "file_type": "rationale",
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "engineering_mindset",
+      "label": "Engineering Mindset",
+      "file_type": "rationale",
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "system_boundaries",
+      "label": "System Boundaries",
+      "file_type": "rationale",
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "card_baseline",
+      "label": "Card UI Baseline",
+      "file_type": "concept",
+      "source_file": "context/ui-registry.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_v4_theme",
+      "label": "Tailwind v4 @theme Pattern",
+      "file_type": "rationale",
+      "source_file": "context/ui-rules.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "posthog_event_tracking",
+      "label": "PostHog Event Tracking",
+      "file_type": "concept",
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "company_research_flow",
+      "label": "Company Research Flow",
+      "file_type": "concept",
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "job_matching_flow",
+      "label": "Job Matching Flow",
+      "file_type": "concept",
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "profile_extraction_flow",
+      "label": "AI Profile Extraction Flow",
+      "file_type": "concept",
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "resume_generation_flow",
+      "label": "Resume PDF Generation Flow",
+      "file_type": "concept",
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_dashboard",
+      "label": "Dashboard Page Design",
+      "file_type": "image",
+      "source_file": "context/designs/dashboard.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_find_jobs",
+      "label": "Find Jobs Page Design",
+      "file_type": "image",
+      "source_file": "context/designs/find-jobs.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_job_details",
+      "label": "Job Details Page Design",
+      "file_type": "image",
+      "source_file": "context/designs/job-details.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_landing_page",
+      "label": "Landing Page Design",
+      "file_type": "image",
+      "source_file": "context/designs/landing-page.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_profile",
+      "label": "Profile Page Design",
+      "file_type": "image",
+      "source_file": "context/designs/profile.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_logo",
+      "label": "JobPilot Logo",
+      "file_type": "image",
+      "source_file": "public/public/logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "images_agnet_log",
+      "label": "Agent Execution Log",
+      "file_type": "image",
+      "source_file": "public/public/images/agnet-log.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "images_dashboard_demo",
+      "label": "Dashboard Browser Demo",
+      "file_type": "image",
+      "source_file": "public/public/images/dashboard-demo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "images_user_icon",
+      "label": "User Avatar Icon",
+      "file_type": "image",
+      "source_file": "public/public/images/user-icon.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_dashboard_stats_section",
+      "label": "Dashboard Stats Cards",
+      "file_type": "image",
+      "source_file": "context/designs/dashboard.png",
+      "source_location": "stats cards area",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_dashboard_activity_feed",
+      "label": "Recent Activity Feed",
+      "file_type": "image",
+      "source_file": "context/designs/dashboard.png",
+      "source_location": "recent activity section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_dashboard_research_chart",
+      "label": "Company Research Activity Chart",
+      "file_type": "image",
+      "source_file": "context/designs/dashboard.png",
+      "source_location": "company research activity section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_dashboard_match_distribution",
+      "label": "Match Score Distribution Chart",
+      "file_type": "image",
+      "source_file": "context/designs/dashboard.png",
+      "source_location": "match score distribution section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_find_jobs_search_form",
+      "label": "Job Search Form",
+      "file_type": "image",
+      "source_file": "context/designs/find-jobs.png",
+      "source_location": "search form area",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_find_jobs_results_table",
+      "label": "Job Results Table",
+      "file_type": "image",
+      "source_file": "context/designs/find-jobs.png",
+      "source_location": "results table area",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_job_details_ai_reasoning",
+      "label": "AI Match Reasoning Section",
+      "file_type": "image",
+      "source_file": "context/designs/job-details.png",
+      "source_location": "ai match reasoning section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_job_details_skills_comparison",
+      "label": "Skills vs Profile Comparison",
+      "file_type": "image",
+      "source_file": "context/designs/job-details.png",
+      "source_location": "required skills section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_job_details_company_research",
+      "label": "Company Research Panel",
+      "file_type": "image",
+      "source_file": "context/designs/job-details.png",
+      "source_location": "company research section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_landing_page_hero",
+      "label": "Landing Page Hero Section",
+      "file_type": "image",
+      "source_file": "context/designs/landing-page.png",
+      "source_location": "hero section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_landing_page_features",
+      "label": "Feature Showcase Sections",
+      "file_type": "image",
+      "source_file": "context/designs/landing-page.png",
+      "source_location": "feature sections",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_profile_resume_upload",
+      "label": "Resume Upload Section",
+      "file_type": "image",
+      "source_file": "context/designs/profile.png",
+      "source_location": "resume section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "designs_profile_form",
+      "label": "Profile Information Form",
+      "file_type": "image",
+      "source_file": "context/designs/profile.png",
+      "source_location": "profile form section",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "claude",
+      "target": "agents",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agents_backup",
+      "target": "agents",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.backup.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agents",
+      "target": "jobpilot",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "memory",
+      "target": "context_progress_tracker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "memory.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_architecture",
+      "target": "jobpilot",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_build_plan",
+      "target": "context_progress_tracker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_code_standards",
+      "target": "context_architecture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_library_docs",
+      "target": "context_code_standards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_ui_registry",
+      "target": "context_ui_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/ui-registry.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_project_overview",
+      "target": "context_architecture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "posthog_setup_report",
+      "target": "posthog",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "posthog-setup-report.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme",
+      "target": "nextjs16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "nextjs16",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "insforge_sdk",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "posthog",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "tailwind_css",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "browserbase",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "stagehand",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "adzuna_api",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "gpt4o",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "react_pdf_renderer",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "type_script",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "build_phases",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobpilot",
+      "target": "system_boundaries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "insforge_sdk",
+      "target": "insforge_client_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "insforge_client_pattern",
+      "target": "profiles_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "insforge_client_pattern",
+      "target": "jobs_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "insforge_client_pattern",
+      "target": "agent_runs_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "insforge_client_pattern",
+      "target": "agent_logs_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "browserbase",
+      "target": "browserbase_session_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "stagehand",
+      "target": "company_research_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "adzuna_api",
+      "target": "job_discovery_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "gpt4o",
+      "target": "openrouter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "gpt4o",
+      "target": "company_research_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "gpt4o",
+      "target": "job_discovery_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_code_standards",
+      "target": "server_action_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_code_standards",
+      "target": "api_route_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_code_standards",
+      "target": "agent_code_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_code_standards",
+      "target": "posthog_event_tracking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_ui_registry",
+      "target": "card_baseline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/ui-registry.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_build_plan",
+      "target": "company_research_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_build_plan",
+      "target": "job_matching_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_build_plan",
+      "target": "profile_extraction_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_build_plan",
+      "target": "resume_generation_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_project_overview",
+      "target": "jobpilot",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_architecture",
+      "target": "insforge_client_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_architecture",
+      "target": "browserbase_session_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_architecture",
+      "target": "job_discovery_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_architecture",
+      "target": "company_research_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_cookie_pattern",
+      "target": "insforge_client_pattern",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "memory.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "auth_cookie_pattern",
+      "target": "insforge_sdk",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "memory.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "ui_first_build_principle",
+      "target": "build_phases",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "engineering_mindset",
+      "target": "context_code_standards",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "system_boundaries",
+      "target": "context_architecture",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_v4_theme",
+      "target": "tailwind_css",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/ui-rules.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_v4_theme",
+      "target": "context_ui_rules",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/ui-rules.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "posthog_event_tracking",
+      "target": "posthog",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "company_research_flow",
+      "target": "company_research_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "job_matching_flow",
+      "target": "job_discovery_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "profile_extraction_flow",
+      "target": "gpt4o",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "resume_generation_flow",
+      "target": "react_pdf_renderer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "resume_generation_flow",
+      "target": "gpt4o",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "server_action_pattern",
+      "target": "insforge_client_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "api_route_pattern",
+      "target": "insforge_client_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agent_code_pattern",
+      "target": "insforge_client_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agent_code_pattern",
+      "target": "agent_logs_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "memory",
+      "target": "context_build_plan",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "memory.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "memory",
+      "target": "context_library_docs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "memory.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "memory",
+      "target": "context_code_standards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "memory.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_project_overview",
+      "target": "company_research_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_project_overview",
+      "target": "job_matching_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_project_overview",
+      "target": "posthog_event_tracking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_library_docs",
+      "target": "browserbase_session_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_library_docs",
+      "target": "company_research_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_library_docs",
+      "target": "openrouter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_library_docs",
+      "target": "posthog",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_library_docs",
+      "target": "react_pdf_renderer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/library-docs.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "posthog_setup_report",
+      "target": "posthog_event_tracking",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "posthog-setup-report.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "posthog_setup_report",
+      "target": "nextjs16",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "posthog-setup-report.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "profiles_table",
+      "target": "insforge_sdk",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "jobs_table",
+      "target": "profiles_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agent_runs_table",
+      "target": "profiles_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agent_logs_table",
+      "target": "agent_runs_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agent_logs_table",
+      "target": "jobs_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agent_logs_table",
+      "target": "profiles_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_progress_tracker",
+      "target": "context_build_plan",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/progress-tracker.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_progress_tracker",
+      "target": "context_architecture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/progress-tracker.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_progress_tracker",
+      "target": "auth_cookie_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/progress-tracker.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "company_research_flow",
+      "target": "stagehand",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "company_research_flow",
+      "target": "browserbase",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "company_research_flow",
+      "target": "gpt4o",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "company_research_flow",
+      "target": "adzuna_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "job_matching_flow",
+      "target": "gpt4o",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "job_matching_flow",
+      "target": "adzuna_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/project-overview.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "profile_extraction_flow",
+      "target": "gpt4o",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "resume_generation_flow",
+      "target": "react_pdf_renderer",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "context/build-plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_dashboard",
+      "target": "designs_dashboard_stats_section",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/dashboard.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_dashboard",
+      "target": "designs_dashboard_activity_feed",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/dashboard.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_dashboard",
+      "target": "designs_dashboard_research_chart",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/dashboard.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_dashboard",
+      "target": "designs_dashboard_match_distribution",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/dashboard.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_find_jobs",
+      "target": "designs_find_jobs_search_form",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/find-jobs.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_find_jobs",
+      "target": "designs_find_jobs_results_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/find-jobs.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_job_details",
+      "target": "designs_job_details_ai_reasoning",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/job-details.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_job_details",
+      "target": "designs_job_details_skills_comparison",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/job-details.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_job_details",
+      "target": "designs_job_details_company_research",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/job-details.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_landing_page",
+      "target": "designs_landing_page_hero",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/landing-page.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_landing_page",
+      "target": "designs_landing_page_features",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/landing-page.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_profile",
+      "target": "designs_profile_resume_upload",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/profile.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_profile",
+      "target": "designs_profile_form",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/profile.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_dashboard",
+      "target": "designs_find_jobs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/dashboard.png",
+      "source_location": "navigation bar",
+      "weight": 1.0
+    },
+    {
+      "source": "designs_dashboard",
+      "target": "designs_profile",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/dashboard.png",
+      "source_location": "navigation bar",
+      "weight": 1.0
+    },
+    {
+      "source": "designs_find_jobs",
+      "target": "designs_job_details",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/find-jobs.png",
+      "source_location": "job row click",
+      "weight": 1.0
+    },
+    {
+      "source": "designs_landing_page",
+      "target": "designs_dashboard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/landing-page.png",
+      "source_location": "dashboard preview embed",
+      "weight": 1.0
+    },
+    {
+      "source": "designs_landing_page",
+      "target": "images_agnet_log",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/landing-page.png",
+      "source_location": "agent log code snippet",
+      "weight": 1.0
+    },
+    {
+      "source": "images_dashboard_demo",
+      "target": "designs_dashboard",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "public/public/images/dashboard-demo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_dashboard_stats_section",
+      "target": "designs_find_jobs_results_table",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "context/designs/dashboard.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_job_details_ai_reasoning",
+      "target": "images_agnet_log",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "context/designs/job-details.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_job_details_skills_comparison",
+      "target": "designs_profile_form",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "context/designs/job-details.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_logo",
+      "target": "designs_dashboard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/public/logo.png",
+      "source_location": "header logo",
+      "weight": 1.0
+    },
+    {
+      "source": "public_logo",
+      "target": "designs_landing_page",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/public/logo.png",
+      "source_location": "header and footer logos",
+      "weight": 1.0
+    },
+    {
+      "source": "images_user_icon",
+      "target": "designs_profile",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "public/public/images/user-icon.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "designs_landing_page_hero",
+      "target": "designs_landing_page_features",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/landing-page.png",
+      "source_location": "page scroll flow",
+      "weight": 1.0
+    },
+    {
+      "source": "designs_find_jobs_search_form",
+      "target": "designs_find_jobs_results_table",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/find-jobs.png",
+      "source_location": "form submission flow",
+      "weight": 1.0
+    },
+    {
+      "source": "designs_profile_resume_upload",
+      "target": "designs_profile_form",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/profile.png",
+      "source_location": "page layout",
+      "weight": 1.0
+    },
+    {
+      "source": "designs_job_details_company_research",
+      "target": "designs_dashboard_research_chart",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "context/designs/job-details.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "insforge_backend_services",
+      "label": "InsForge Backend Services",
+      "nodes": [
+        "insforge_sdk",
+        "profiles_table",
+        "jobs_table",
+        "agent_runs_table",
+        "agent_logs_table",
+        "insforge_client_pattern"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/architecture.md"
+    },
+    {
+      "id": "company_research_pipeline",
+      "label": "Company Research Pipeline",
+      "nodes": [
+        "company_research_flow",
+        "company_research_pattern",
+        "browserbase",
+        "stagehand",
+        "gpt4o",
+        "adzuna_api"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/build-plan.md"
+    },
+    {
+      "id": "agent_operations",
+      "label": "Agent Operations",
+      "nodes": [
+        "agent_code_pattern",
+        "api_route_pattern",
+        "browserbase",
+        "stagehand",
+        "adzuna_api",
+        "gpt4o",
+        "agent_logs_table"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/code-standards.md"
+    },
+    {
+      "id": "core_navigation_flow",
+      "label": "Core App Navigation Flow",
+      "nodes": [
+        "designs_dashboard",
+        "designs_find_jobs",
+        "designs_job_details",
+        "designs_profile"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context/designs/dashboard.png"
+    },
+    {
+      "id": "ai_matching_pipeline",
+      "label": "AI Job Matching Pipeline",
+      "nodes": [
+        "designs_find_jobs_search_form",
+        "designs_find_jobs_results_table",
+        "designs_job_details_ai_reasoning",
+        "designs_job_details_skills_comparison",
+        "images_agnet_log"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "context/designs/find-jobs.png"
+    },
+    {
+      "id": "user_profile_data_flow",
+      "label": "User Profile Data Flow",
+      "nodes": [
+        "designs_profile",
+        "designs_profile_resume_upload",
+        "designs_profile_form",
+        "designs_job_details_skills_comparison"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "context/designs/profile.png"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

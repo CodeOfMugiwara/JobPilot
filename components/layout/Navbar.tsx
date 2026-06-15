@@ -1,12 +1,35 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { insforge } from "@/lib/insforge-client";
+import { clearAccessTokenCookie } from "@/lib/auth-cookie";
 import posthog from "posthog-js";
 
 export function Navbar() {
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const router = useRouter();
+
+  useEffect(() => {
+    let mounted = true;
+    insforge.auth.getCurrentUser().then(({ data: { user } }) => {
+      if (mounted) setIsLoggedIn(!!user);
+    });
+    return () => { mounted = false; };
+  }, []);
+
+  const handleSignOut = async () => {
+    posthog.capture("signed_out", { source_page: "navbar" });
+    posthog.reset();
+    clearAccessTokenCookie();
+    await insforge.auth.signOut();
+    router.push("/login");
+  };
+
   return (
     <header className="sticky top-0 z-50 h-16 w-full border-b border-border bg-surface">
-      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6">
+      <div className="mx-auto flex h-full max-w-[1200px] items-center justify-between px-6">
         <Link href="/" className="flex items-center gap-2">
           <div className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-accent">
             <svg
@@ -48,13 +71,36 @@ export function Navbar() {
           </Link>
         </nav>
 
-        <Link
-          href="/login"
-          onClick={() => posthog.capture("nav_cta_clicked")}
-          className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent-dark"
-        >
-          Start for free
-        </Link>
+        {isLoggedIn ? (
+          <button
+            onClick={handleSignOut}
+            className="flex items-center gap-2 rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent-dark"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+            Sign out
+          </button>
+        ) : (
+          <Link
+            href="/login"
+            onClick={() => posthog.capture("nav_cta_clicked")}
+            className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent-dark"
+          >
+            Start for free
+          </Link>
+        )}
       </div>
     </header>
   );

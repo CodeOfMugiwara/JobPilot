@@ -1,9 +1,10 @@
 "use client";
 
 import { insforge } from "@/lib/insforge-client";
-import { getPostHogClient } from "@/lib/posthog-client";
+import { setAccessTokenCookie } from "@/lib/auth-cookie";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState, Suspense } from "react";
+import posthog from "posthog-js";
 
 function CallbackHandler() {
   const router = useRouter();
@@ -12,7 +13,6 @@ function CallbackHandler() {
 
   useEffect(() => {
     const handleCallback = async () => {
-      const posthog = getPostHogClient();
       const insforgeError = searchParams.get("insforge_error");
       const authStatus = searchParams.get("insforge_status");
 
@@ -35,6 +35,11 @@ function CallbackHandler() {
         try {
           const { data } = await insforge.auth.getCurrentUser();
           if (data?.user) {
+            const headers = insforge.getHttpClient().getHeaders();
+            const authHeader = headers["Authorization"];
+            if (authHeader) {
+              setAccessTokenCookie(authHeader.replace("Bearer ", ""));
+            }
             posthog.identify(data.user.id, {
               email: data.user.email,
             });

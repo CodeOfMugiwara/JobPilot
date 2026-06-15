@@ -1,0 +1,469 @@
+{
+  "communities": {
+    "0": [
+      "actions_profile",
+      "actions_profile_isprofilecomplete",
+      "actions_profile_required_fields",
+      "actions_profile_saveprofile",
+      "actions_resume",
+      "actions_resume_uploadresume",
+      "activity_route",
+      "activity_route_activityentry",
+      "activity_route_get",
+      "activity_route_timeago",
+      "agent_matcher",
+      "agent_matcher_scoredjob",
+      "agent_matcher_scorejob",
+      "extract_route",
+      "extract_route_post",
+      "find_route",
+      "find_route_post",
+      "generate_route",
+      "generate_route_createresumedocument",
+      "generate_route_post",
+      "generate_route_resumecontent",
+      "generate_route_styles",
+      "jobs_route",
+      "jobs_route_get",
+      "lib_adzuna",
+      "lib_adzuna_adzunajob",
+      "lib_adzuna_detectcountry",
+      "lib_adzuna_searchjobs",
+      "lib_insforge_server",
+      "lib_insforge_server_createinsforgeserver",
+      "lib_openai",
+      "lib_openai_openai",
+      "lib_posthog_server",
+      "lib_posthog_server_getposthogclient",
+      "lib_posthog_server_shutdownposthog",
+      "rescore_route",
+      "rescore_route_post",
+      "stats_route",
+      "stats_route_get",
+      "types_index_profile"
+    ],
+    "1": [
+      "id_page",
+      "id_page_jobdetailspage",
+      "job_details_aimatchreasoning",
+      "job_details_aimatchreasoning_aimatchreasoning",
+      "job_details_aimatchreasoning_aimatchreasoningprops",
+      "job_details_companyresearch",
+      "job_details_companyresearch_companyresearch",
+      "job_details_companyresearch_companyresearchprops",
+      "job_details_jobdescription",
+      "job_details_jobdescription_jobdescription",
+      "job_details_jobdescription_jobdescriptionprops",
+      "job_details_jobheader",
+      "job_details_jobheader_getscorecolor",
+      "job_details_jobheader_jobheader",
+      "job_details_jobheader_jobheaderprops",
+      "job_details_jobinfocards",
+      "job_details_jobinfocards_formatdate",
+      "job_details_jobinfocards_formatjobtype",
+      "job_details_jobinfocards_jobinfocards",
+      "job_details_jobinfocards_jobinfocardsprops",
+      "job_details_researchprogress",
+      "job_details_researchprogress_researchprogress",
+      "job_details_researchprogress_researchprogressprops",
+      "job_details_researchprogress_researchstep",
+      "job_details_researchprogress_stepdef",
+      "job_details_researchprogress_steps",
+      "job_details_skillscomparison",
+      "job_details_skillscomparison_skillscomparison",
+      "job_details_skillscomparison_skillscomparisonprops",
+      "types_index",
+      "types_index_agentlog",
+      "types_index_agentrun",
+      "types_index_companyresearch",
+      "types_index_education",
+      "types_index_job"
+    ],
+    "2": [
+      "callback_page",
+      "callback_page_authcallbackpage",
+      "callback_page_callbackhandler",
+      "layout_navbar",
+      "lib_auth_cookie",
+      "lib_auth_cookie_clearaccesstokencookie",
+      "lib_auth_cookie_getaccesstokenfromcookie",
+      "lib_auth_cookie_setaccesstokencookie",
+      "lib_insforge_client",
+      "lib_insforge_client_insforge",
+      "login_page",
+      "login_page_loginpage",
+      "profile_completionindicator",
+      "profile_completionindicator_completionindicator",
+      "profile_completionindicator_completionindicatorprops",
+      "profile_page",
+      "profile_page_calculatecompletion",
+      "profile_page_field_labels",
+      "profile_page_profilepage",
+      "profile_page_required_fields",
+      "profile_profileform",
+      "profile_profileform_empty_work_exp",
+      "profile_profileform_profileform",
+      "profile_profileform_profileformprops",
+      "profile_resumeupload",
+      "profile_resumeupload_resumeupload",
+      "profile_resumeupload_resumeuploadprops",
+      "types_index_workexperience"
+    ],
+    "3": [
+      "dashboard_analyticscharts",
+      "dashboard_analyticscharts_analyticscharts",
+      "dashboard_analyticscharts_chartday",
+      "dashboard_analyticscharts_chartsdata",
+      "dashboard_analyticscharts_charttooltip",
+      "dashboard_analyticscharts_emptystate",
+      "dashboard_analyticscharts_hasdata",
+      "dashboard_analyticscharts_hasmatchdata",
+      "dashboard_analyticscharts_matchbucket",
+      "dashboard_analyticscharts_researchactivitychart",
+      "dashboard_page",
+      "dashboard_page_dashboardpage",
+      "dashboard_page_empty_charts",
+      "dashboard_page_empty_stats",
+      "dashboard_recentactivity",
+      "dashboard_recentactivity_activityentry",
+      "dashboard_recentactivity_dot_styles",
+      "dashboard_recentactivity_emptystate",
+      "dashboard_recentactivity_recentactivity",
+      "dashboard_statsbar",
+      "dashboard_statsbar_buildstats",
+      "dashboard_statsbar_dashboardstats",
+      "dashboard_statsbar_stat",
+      "dashboard_statsbar_statsbar"
+    ],
+    "4": [
+      "find_jobs_jobfilters",
+      "find_jobs_jobfilters_jobfilters",
+      "find_jobs_jobfilters_jobfiltersprops",
+      "find_jobs_jobspagination",
+      "find_jobs_jobspagination_jobspagination",
+      "find_jobs_jobspagination_jobspaginationprops",
+      "find_jobs_jobstable",
+      "find_jobs_jobstable_formatdate",
+      "find_jobs_jobstable_getscorecolor",
+      "find_jobs_jobstable_jobstable",
+      "find_jobs_jobstable_jobstableprops",
+      "find_jobs_matchinsights",
+      "find_jobs_matchinsights_getaveragescore",
+      "find_jobs_matchinsights_getscorecolor",
+      "find_jobs_matchinsights_gettopmissingskills",
+      "find_jobs_matchinsights_matchinsights",
+      "find_jobs_matchinsights_matchinsightsprops",
+      "find_jobs_page",
+      "find_jobs_page_fetchresult",
+      "find_jobs_page_findjobspage",
+      "find_jobs_searchcontrols",
+      "find_jobs_searchcontrols_searchcontrols",
+      "find_jobs_searchcontrols_searchcontrolsprops"
+    ],
+    "5": [
+      "tsconfig",
+      "tsconfig_compileroptions",
+      "tsconfig_compileroptions_allowjs",
+      "tsconfig_compileroptions_esmoduleinterop",
+      "tsconfig_compileroptions_incremental",
+      "tsconfig_compileroptions_isolatedmodules",
+      "tsconfig_compileroptions_jsx",
+      "tsconfig_compileroptions_lib",
+      "tsconfig_compileroptions_module",
+      "tsconfig_compileroptions_moduleresolution",
+      "tsconfig_compileroptions_noemit",
+      "tsconfig_compileroptions_paths",
+      "tsconfig_compileroptions_plugins",
+      "tsconfig_compileroptions_resolvejsonmodule",
+      "tsconfig_compileroptions_skiplibcheck",
+      "tsconfig_compileroptions_strict",
+      "tsconfig_compileroptions_target",
+      "tsconfig_exclude",
+      "tsconfig_include",
+      "tsconfig_paths"
+    ],
+    "6": [
+      "agent_research",
+      "agent_research_derivehomepageurl",
+      "agent_research_emptydossier",
+      "agent_research_extracthomepagedata",
+      "agent_research_extractsubpages",
+      "agent_research_fallbackurl",
+      "agent_research_homepagedata",
+      "agent_research_homepageschema",
+      "agent_research_link_priority",
+      "agent_research_researchcompany",
+      "agent_research_researchprogress",
+      "agent_research_stripsubdomain",
+      "agent_research_subpagedata",
+      "agent_research_subpageschema",
+      "agent_research_synthesizedossier",
+      "lib_browserbase",
+      "lib_browserbase_createbrowserbaseclient",
+      "research_route",
+      "research_route_post"
+    ],
+    "7": [
+      "package",
+      "package_devdependencies",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_config_next",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_postcss",
+      "package_devdependencies_types_node",
+      "package_devdependencies_types_pdf_parse",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_lint",
+      "package_scripts_start",
+      "package_version"
+    ],
+    "8": [
+      "app_page",
+      "app_page_home",
+      "homepage_agentlog",
+      "homepage_agentlog_agentlog",
+      "homepage_agentlog_features",
+      "homepage_bottomcta",
+      "homepage_bottomcta_bottomcta",
+      "homepage_features",
+      "homepage_features_features",
+      "homepage_hero",
+      "homepage_hero_hero",
+      "homepage_testimonial",
+      "homepage_testimonial_testimonial",
+      "layout_footer",
+      "layout_footer_footer",
+      "layout_navbar_navbar"
+    ],
+    "9": [
+      "package_dependencies",
+      "package_dependencies_browserbasehq_sdk",
+      "package_dependencies_browserbasehq_stagehand",
+      "package_dependencies_insforge_sdk",
+      "package_dependencies_next",
+      "package_dependencies_openai",
+      "package_dependencies_pdf_parse",
+      "package_dependencies_posthog_js",
+      "package_dependencies_posthog_node",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_dependencies_react_pdf_renderer",
+      "package_dependencies_recharts"
+    ],
+    "10": [
+      "charts_route",
+      "charts_route_builddaylabels",
+      "charts_route_chartday",
+      "charts_route_day_names",
+      "charts_route_daykey",
+      "charts_route_get",
+      "charts_route_match_ranges",
+      "charts_route_matchbucket",
+      "charts_route_shortdaylabel"
+    ],
+    "11": [
+      "proxy",
+      "proxy_authroutes",
+      "proxy_config",
+      "proxy_protectedroutes",
+      "proxy_proxy"
+    ],
+    "12": [
+      "app_layout",
+      "app_layout_inter",
+      "app_layout_metadata",
+      "app_layout_rootlayout"
+    ],
+    "13": [
+      "eslint_config",
+      "eslint_config_eslintconfig"
+    ],
+    "14": [
+      "next_config",
+      "next_config_nextconfig"
+    ],
+    "15": [
+      "postcss_config",
+      "postcss_config_config"
+    ],
+    "16": [
+      "instrumentation_client"
+    ],
+    "17": [
+      "lib_utils"
+    ]
+  },
+  "cohesion": {
+    "0": 0.1064102564102564,
+    "1": 0.09915966386554621,
+    "2": 0.1111111111111111,
+    "3": 0.12318840579710146,
+    "4": 0.11857707509881422,
+    "5": 0.1,
+    "6": 0.16374269005847952,
+    "7": 0.10526315789473684,
+    "8": 0.175,
+    "9": 0.15384615384615385,
+    "10": 0.2777777777777778,
+    "11": 0.4,
+    "12": 0.5,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0
+  },
+  "gods": [
+    {
+      "id": "lib_insforge_server_createinsforgeserver",
+      "label": "createInsforgeServer()",
+      "degree": 22
+    },
+    {
+      "id": "tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "types_index_job",
+      "label": "Job",
+      "degree": 11
+    },
+    {
+      "id": "lib_insforge_client_insforge",
+      "label": "insforge",
+      "degree": 8
+    },
+    {
+      "id": "find_route_post",
+      "label": "POST()",
+      "degree": 7
+    },
+    {
+      "id": "types_index_profile",
+      "label": "Profile",
+      "degree": 7
+    },
+    {
+      "id": "layout_navbar_navbar",
+      "label": "Navbar()",
+      "degree": 6
+    },
+    {
+      "id": "lib_auth_cookie_setaccesstokencookie",
+      "label": "setAccessTokenCookie()",
+      "degree": 6
+    },
+    {
+      "id": "lib_posthog_server_getposthogclient",
+      "label": "getPostHogClient()",
+      "degree": 6
+    },
+    {
+      "id": "actions_profile_saveprofile",
+      "label": "saveProfile()",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "CallbackHandler()",
+      "target": "setAccessTokenCookie()",
+      "source_files": [
+        "app/(auth)/callback/page.tsx",
+        "lib/auth-cookie.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `CallbackHandler()` unexpectedly reaches hub `setAccessTokenCookie()`"
+    },
+    {
+      "source": "GET()",
+      "target": "createInsforgeServer()",
+      "source_files": [
+        "app/api/dashboard/charts/route.ts",
+        "lib/insforge-server.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "GET()",
+      "target": "createInsforgeServer()",
+      "source_files": [
+        "app/api/dashboard/stats/route.ts",
+        "lib/insforge-server.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `GET()` unexpectedly reaches hub `createInsforgeServer()`"
+    },
+    {
+      "source": "GET()",
+      "target": "createInsforgeServer()",
+      "source_files": [
+        "app/api/jobs/route.ts",
+        "lib/insforge-server.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `GET()` unexpectedly reaches hub `createInsforgeServer()`"
+    },
+    {
+      "source": "POST()",
+      "target": "createInsforgeServer()",
+      "source_files": [
+        "app/api/resume/extract/route.ts",
+        "lib/insforge-server.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `POST()` unexpectedly reaches hub `createInsforgeServer()`"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `createInsforgeServer()` connect `Community 0` to `Community 10`, `Community 6`?",
+      "why": "High betweenness centrality (0.090) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Navbar()` connect `Community 8` to `Community 1`, `Community 2`, `Community 3`, `Community 4`?",
+      "why": "High betweenness centrality (0.058) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `insforge` connect `Community 2` to `Community 1`, `Community 3`, `Community 4`?",
+      "why": "High betweenness centrality (0.030) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `REQUIRED_FIELDS`, `ScoredJob`, `homepageSchema` to the rest of the system?",
+      "why": "99 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1064102564102564 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09915966386554621 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

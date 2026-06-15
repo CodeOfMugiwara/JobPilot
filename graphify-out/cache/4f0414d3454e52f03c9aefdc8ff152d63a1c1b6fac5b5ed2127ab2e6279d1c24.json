@@ -1,0 +1,1 @@
+{"nodes": [{"id": "lib_insforge_client_ts", "label": "insforge-client.ts", "file_type": "code", "source_file": "lib\\insforge-client.ts", "source_location": "L1"}], "edges": [{"source": "lib_insforge_client_ts", "target": "ssr", "relation": "imports_from", "confidence": "EXTRACTED", "source_file": "lib\\insforge-client.ts", "source_location": "L1", "weight": 1.0}]}

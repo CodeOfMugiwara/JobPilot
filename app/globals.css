@@ -54,6 +54,7 @@
 
   /* Warning — orange */
   --color-warning: #ff8904;
+  --color-warning-muted: #fff7ed;
   --color-warning-foreground: #ffffff;
 
   /* Error — red */

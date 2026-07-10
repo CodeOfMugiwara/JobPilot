@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from "react";
 import { useRouter, useParams } from "next/navigation";
 import { insforge } from "@/lib/insforge-client";
 import { setAccessTokenCookie } from "@/lib/auth-cookie";
+import posthog from "posthog-js";
 import { Navbar } from "@/components/layout/Navbar";
 import { JobHeader } from "@/components/job-details/JobHeader";
 import { JobInfoCards } from "@/components/job-details/JobInfoCards";
@@ -114,6 +115,14 @@ export default function JobDetailsPage() {
             href={job.external_apply_url}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() =>
+              posthog.capture("job_applied", {
+                job_id: job.id,
+                job_title: job.title,
+                company: job.company,
+                match_score: job.match_score,
+              })
+            }
             className="block w-full py-3 bg-accent text-accent-foreground text-sm font-medium rounded-lg hover:bg-accent-dark transition-colors text-center"
           >
             Apply Now at {job.company}

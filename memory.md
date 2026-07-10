@@ -8,8 +8,8 @@
 ## Current Status
 
 **Phase:** 5 — Dashboard (ALL FEATURES COMPLETE)
-**Last completed:** 17 Analytics Charts — PostHog Data
-**Next:** All 17 features complete. Dashboard fully wired with real data.
+**Last completed:** Company Research Formatting + Google Login Fix
+**Next:** All 17 features complete. Dashboard fully wired with real data. Polish and bug fixes in progress.
 
 ---
 
@@ -421,7 +421,7 @@
 
 ## Next session starts with
 
-1. All 17 features are complete. The dashboard is fully wired with real data. Next steps would be polish, testing, or new features beyond the original build plan.
+1. All 17 features are complete. The dashboard is fully wired with real data. Google login is now working (fixed env var). Company research formatting improved with better bullet points and GPT prompt.
 
 ## Open questions
 
@@ -577,3 +577,29 @@
 - SSE parsing initially used incorrect lookahead pattern — rewrote to use `currentEventType` state variable for proper event/data line pairing
 - `ResearchProgress` type was missing `"save"` step — added to match API route emissions
 - Unused `isPending` variable — removed to satisfy linter
+
+---
+
+### Phase 5.17.1 — Company Research Formatting + Google Login Fix (Complete, Session: Jul 11 2026)
+
+**What was built:**
+- `components/job-details/CompanyResearch.tsx` — Improved formatting: bullet points now use colored dots (purple for Culture, green for Your Edge, orange for Gaps, blue for Smart Questions) instead of text characters. Better spacing between sections (space-y-7), larger gap between bullet items (space-y-2.5), improved heading margins (mb-3). Tech stack badges use larger padding. Sources section has more padding before border.
+- `agent/research.ts` — Enhanced GPT prompt with specific formatting instructions: each array field must contain clear, standalone bullet points starting with action verbs. Added concrete examples for culture ("Innovation-driven"), gaps ("Lack of strong business acumen; frame your experience..."), and questions (referencing specific company details). JSON schema now includes descriptive comments for each field.
+- `.env.local` — Fixed `NEXT_PUBLIC_INSFORGE_URL` from API key (`ik_a6ecf3319785798e007e37c7bb408ef7`) to actual URL (`https://6mmemwn5.ap-southeast.insforge.app`). This was causing Google OAuth to fail silently.
+- `app/(auth)/login/page.tsx` — Added error handling to `handleOAuth`: checks SDK return value for errors, logs failed login to PostHog, and resets loading state on failure.
+
+**Decisions made:**
+- Bullet points use colored dots (`w-1.5 h-1.5 rounded-full`) instead of text characters for cleaner visual appearance
+- Each section has consistent spacing (space-y-7 between sections, space-y-2.5 between items)
+- GPT prompt now explicitly requires bullet points to start with action verbs and be standalone items
+- Google login fix: environment variable was swapped — `NEXT_PUBLIC_INSFORGE_URL` had the API key instead of the URL
+
+**Problems solved:**
+- **Google login stuck on loading:** Root cause was `NEXT_PUBLIC_INSFORGE_URL` containing an API key instead of a URL. InsForge SDK uses this as `baseUrl` and builds OAuth URLs via `new URL(path, baseUrl)`, which throws "Invalid URL". The SDK catches this and returns `{ data: {}, error }`, but the login page never checked for errors. Fixed by updating env var and adding error handling.
+- **Company research formatting:** Updated component styling to match desired design with colored bullet dots and better spacing.
+
+**Files changed:**
+- `components/job-details/CompanyResearch.tsx` — improved formatting
+- `agent/research.ts` — enhanced GPT prompt
+- `.env.local` — fixed NEXT_PUBLIC_INSFORGE_URL
+- `app/(auth)/login/page.tsx` — added error handling

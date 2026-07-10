@@ -14,7 +14,12 @@ export function Navbar() {
   useEffect(() => {
     let mounted = true;
     insforge.auth.getCurrentUser().then(({ data: { user } }) => {
-      if (mounted) setIsLoggedIn(!!user);
+      if (mounted) {
+        setIsLoggedIn(!!user);
+        if (user) {
+          posthog.identify(user.id, { email: user.email });
+        }
+      }
     });
     return () => { mounted = false; };
   }, []);

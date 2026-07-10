@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import pdf from "pdf-parse";
 import { openai } from "@/lib/openai";
 import { createInsforgeServer } from "@/lib/insforge-server";
+import { getPostHogClient, shutdownPostHog } from "@/lib/posthog-server";
 
 export async function POST() {
   try {
@@ -116,6 +117,13 @@ Rules:
     }
 
     const extracted = JSON.parse(content);
+
+    const posthog = getPostHogClient();
+    posthog.capture({
+      distinctId: user.id,
+      event: "resume_extracted",
+    });
+    await shutdownPostHog();
 
     return NextResponse.json({ success: true, data: extracted });
   } catch (error) {

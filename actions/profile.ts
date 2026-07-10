@@ -88,17 +88,22 @@ export async function saveProfile(
       return { success: false, error: `Failed to save profile: ${dbError.message}` };
     }
 
-    if (is_complete && !existing) {
-      try {
-        const posthog = getPostHogClient();
+    try {
+      const posthog = getPostHogClient();
+      posthog.capture({
+        distinctId: user.id,
+        event: "profile_saved",
+        properties: { is_complete, completion_percentage: is_complete ? 100 : undefined },
+      });
+      if (is_complete && !existing) {
         posthog.capture({
           distinctId: user.id,
           event: "profile_completed",
         });
-        await posthog.shutdown();
-      } catch {
-        // PostHog is non-critical — don't let it break the save
       }
+      await posthog.shutdown();
+    } catch {
+      // PostHog is non-critical — don't let it break the save
     }
 
     revalidatePath("/profile");

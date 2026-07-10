@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createInsforgeServer } from "@/lib/insforge-server";
+import { getPostHogClient, shutdownPostHog } from "@/lib/posthog-server";
 
 export async function uploadResume(
   file: File,
@@ -39,6 +40,13 @@ export async function uploadResume(
       console.error("[actions/resume]", dbError);
       return { success: false, error: "Failed to save resume URL" };
     }
+
+    const posthog = getPostHogClient();
+    posthog.capture({
+      distinctId: user.id,
+      event: "resume_uploaded",
+    });
+    await shutdownPostHog();
 
     revalidatePath("/profile");
     return { success: true, url: data.url };

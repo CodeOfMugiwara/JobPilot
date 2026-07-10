@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { createInsforgeServer } from "@/lib/insforge-server";
 import { scoreJob } from "@/agent/matcher";
+import { getPostHogClient, shutdownPostHog } from "@/lib/posthog-server";
 
 export async function POST() {
   try {
@@ -70,6 +71,14 @@ export async function POST() {
         console.error("[api/agent/rescore] failed to rescore job:", jobError);
       }
     }
+
+    const posthog = getPostHogClient();
+    posthog.capture({
+      distinctId: user.id,
+      event: "jobs_rescored",
+      properties: { rescoredCount },
+    });
+    await shutdownPostHog();
 
     return NextResponse.json({
       success: true,

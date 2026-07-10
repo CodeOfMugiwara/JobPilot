@@ -226,18 +226,19 @@ Rules:
 - Turn the candidate's missing skills into a strategy: how to frame the gap honestly and what adjacent experience to lean on.
 - Talking points and questions must reference real things from the research, the kind of detail that signals the candidate did their homework.
 - Keep every item tight: one or two sentences. No fluff.
+- For array fields (culture, yourEdge, gapsToAddress, smartQuestions, interviewPrep), each item must be a clear, standalone bullet point. Start each with a strong action verb or key insight. No bullet should be a full paragraph.
 
 Return ONLY valid JSON matching this shape:
 {
-  "companyOverview": "string",
-  "techStack": ["string"],
-  "culture": ["string"],
-  "whyThisRole": "string",
-  "yourEdge": ["string"],
-  "gapsToAddress": ["string"],
-  "smartQuestions": ["string"],
-  "interviewPrep": ["string"],
-  "sources": ["string"]
+  "companyOverview": "string (2-3 sentences max)",
+  "techStack": ["string (one technology per item, e.g. 'React', 'TypeScript', 'AWS')"],
+  "culture": ["string (one concise cultural trait per item, e.g. 'Innovation-driven', 'Collaborative environment', 'Focus on business value')"],
+  "whyThisRole": "string (2-3 sentences connecting candidate to role)",
+  "yourEdge": ["string (one specific advantage per item, referencing candidate's actual skills and experience)"],
+  "gapsToAddress": ["string (one gap per item with framing strategy, e.g. 'Lack of strong business acumen; frame your experience in developing tools that solve real-world problems as a demonstration of understanding business needs.')"],
+  "smartQuestions": ["string (one question per item that references specific company details, showing research was done)"],
+  "interviewPrep": ["string (one talking point per item connecting candidate's experience to company needs)"],
+  "sources": ["string (source name and type, e.g. 'Lockheed Martin job posting', 'Company about page')"]
 }`;
 
   const userPrompt = `COMPANY RESEARCH (from their website):

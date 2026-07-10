@@ -192,10 +192,10 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
       {/* Results */}
       {research && (
-        <div className="space-y-6">
+        <div className="space-y-7">
           {research.companyOverview && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Company Overview
               </h3>
               <p className="text-sm leading-relaxed text-text-secondary">
@@ -206,14 +206,14 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
           {research.techStack && research.techStack.length > 0 && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Tech Stack
               </h3>
               <div className="flex flex-wrap gap-2">
                 {research.techStack.map((tech) => (
                   <span
                     key={tech}
-                    className="inline-block px-2.5 py-1 text-xs font-medium rounded-full bg-accent-light text-accent"
+                    className="inline-block px-3 py-1.5 text-xs font-medium rounded-full bg-accent-light text-accent"
                   >
                     {tech}
                   </span>
@@ -224,16 +224,16 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
           {research.culture && research.culture.length > 0 && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Culture
               </h3>
-              <ul className="space-y-1.5">
+              <ul className="space-y-2.5">
                 {research.culture.map((item) => (
                   <li
                     key={item}
-                    className="text-sm text-text-secondary flex items-start gap-2"
+                    className="text-sm text-text-secondary flex items-start gap-3"
                   >
-                    <span className="text-accent mt-1.5 shrink-0">•</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-accent mt-2 shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -243,7 +243,7 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
           {research.whyThisRole && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Why This Role
               </h3>
               <p className="text-sm leading-relaxed text-text-secondary">
@@ -254,16 +254,16 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
           {research.yourEdge && research.yourEdge.length > 0 && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Your Edge
               </h3>
-              <ul className="space-y-1.5">
+              <ul className="space-y-2.5">
                 {research.yourEdge.map((item) => (
                   <li
                     key={item}
-                    className="text-sm text-text-secondary flex items-start gap-2"
+                    className="text-sm text-text-secondary flex items-start gap-3"
                   >
-                    <span className="text-success mt-1.5 shrink-0">•</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-success mt-2 shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -273,16 +273,16 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
           {research.gapsToAddress && research.gapsToAddress.length > 0 && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Gaps to Address
               </h3>
-              <ul className="space-y-1.5">
+              <ul className="space-y-2.5">
                 {research.gapsToAddress.map((item) => (
                   <li
                     key={item}
-                    className="text-sm text-text-secondary flex items-start gap-2"
+                    className="text-sm text-text-secondary flex items-start gap-3"
                   >
-                    <span className="text-warning mt-1.5 shrink-0">•</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-warning mt-2 shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -292,16 +292,16 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
           {research.smartQuestions && research.smartQuestions.length > 0 && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Smart Questions
               </h3>
-              <ul className="space-y-1.5">
+              <ul className="space-y-2.5">
                 {research.smartQuestions.map((item) => (
                   <li
                     key={item}
-                    className="text-sm text-text-secondary flex items-start gap-2"
+                    className="text-sm text-text-secondary flex items-start gap-3"
                   >
-                    <span className="text-info mt-1.5 shrink-0">•</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-info mt-2 shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -311,16 +311,16 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
 
           {research.interviewPrep && research.interviewPrep.length > 0 && (
             <div>
-              <h3 className="text-sm font-semibold text-text-primary mb-2">
+              <h3 className="text-sm font-semibold text-text-primary mb-3">
                 Interview Prep
               </h3>
-              <ul className="space-y-1.5">
+              <ul className="space-y-2.5">
                 {research.interviewPrep.map((item) => (
                   <li
                     key={item}
-                    className="text-sm text-text-secondary flex items-start gap-2"
+                    className="text-sm text-text-secondary flex items-start gap-3"
                   >
-                    <span className="text-accent mt-1.5 shrink-0">•</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-accent mt-2 shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -329,7 +329,7 @@ export function CompanyResearch({ job }: CompanyResearchProps) {
           )}
 
           {research.sources && research.sources.length > 0 && (
-            <div className="pt-2 border-t border-border">
+            <div className="pt-4 border-t border-border">
               <p className="text-xs text-text-muted">
                 Sources: {research.sources.join(", ")}
               </p>

@@ -10,9 +10,13 @@ export default function LoginPage() {
   const handleOAuth = async (provider: "google" | "github") => {
     setLoading(provider);
     posthog.capture("login_started", { provider });
-    await insforge.auth.signInWithOAuth(provider, {
+    const { error } = await insforge.auth.signInWithOAuth(provider, {
       redirectTo: `${window.location.origin}/callback`,
     });
+    if (error) {
+      posthog.capture("login_failed", { reason: error.message });
+      setLoading(null);
+    }
   };
 
   return (

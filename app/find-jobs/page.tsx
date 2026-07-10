@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { insforge } from "@/lib/insforge-client";
 import { setAccessTokenCookie } from "@/lib/auth-cookie";
+import posthog from "posthog-js";
 import { Navbar } from "@/components/layout/Navbar";
 import { SearchControls } from "@/components/find-jobs/SearchControls";
 import { JobFilters } from "@/components/find-jobs/JobFilters";
@@ -160,6 +161,13 @@ export default function FindJobsPage() {
   };
 
   const handleSelectJob = (jobId: string) => {
+    const job = jobs.find((j) => j.id === jobId);
+    posthog.capture("job_viewed", {
+      job_id: jobId,
+      job_title: job?.title,
+      company: job?.company,
+      match_score: job?.match_score,
+    });
     router.push(`/find-jobs/${jobId}`);
   };
 

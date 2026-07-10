@@ -3,6 +3,7 @@ import { renderToBuffer } from "@react-pdf/renderer";
 import { Document, Page, Text, View, StyleSheet } from "@react-pdf/renderer";
 import { openai } from "@/lib/openai";
 import { createInsforgeServer } from "@/lib/insforge-server";
+import { getPostHogClient, shutdownPostHog } from "@/lib/posthog-server";
 import type { Profile } from "@/types";
 
 type ResumeContent = {
@@ -219,6 +220,13 @@ Rules:
     } catch (storageError) {
       console.error("[api/resume/generate] storage upload failed:", storageError);
     }
+
+    const posthog = getPostHogClient();
+    posthog.capture({
+      distinctId: user.id,
+      event: "resume_generated",
+    });
+    await shutdownPostHog();
 
     return new Response(arrayBuffer, {
       headers: {

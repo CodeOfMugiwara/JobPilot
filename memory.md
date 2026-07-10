@@ -8,8 +8,8 @@
 ## Current Status
 
 **Phase:** 5 — Dashboard (ALL FEATURES COMPLETE)
-**Last completed:** Company Research Formatting + Google Login Fix
-**Next:** All 17 features complete. Dashboard fully wired with real data. Polish and bug fixes in progress.
+**Last completed:** Netlify Production Fixes (PostHog rewrites, capture_exceptions)
+**Next:** All 17 features complete. App deployed to Netlify. PostHog analytics and login working in production.
 
 ---
 
@@ -421,11 +421,11 @@
 
 ## Next session starts with
 
-1. All 17 features are complete. The dashboard is fully wired with real data. Google login is now working (fixed env var). Company research formatting improved with better bullet points and GPT prompt.
+1. All 17 features complete. Deployed to Netlify at `https://jobbpilot.netlify.app`. Login works. PostHog analytics working (fixed with netlify.toml rewrites). All features functional in production.
 
 ## Open questions
 
-- None — all features complete.
+- None — all features complete and deployed.
 
 ---
 
@@ -603,3 +603,24 @@
 - `agent/research.ts` — enhanced GPT prompt
 - `.env.local` — fixed NEXT_PUBLIC_INSFORGE_URL
 - `app/(auth)/login/page.tsx` — added error handling
+
+---
+
+### Phase 5.17.2 — Netlify Production Fixes (Complete, Session: Jul 11 2026)
+
+**What was built:**
+- `netlify.toml` — New file. Netlify build configuration with PostHog redirect rules. Three `[[redirects]]` sections proxy `/ingest/static/*`, `/ingest/array/*`, and `/ingest/*` to PostHog's servers. Netlify does not run Next.js `rewrites()` from `next.config.ts`, so these redirects are required for PostHog analytics to work in production.
+- `instrumentation-client.ts` — Changed `capture_exceptions: true` to `capture_exceptions: false`. Added `typeof window !== "undefined"` guard and null check on PostHog token. Prevents PostHog from intercepting unhandled exceptions and potentially breaking the app when its own analytics requests fail.
+
+**Decisions made:**
+- PostHog rewrites go in `netlify.toml` because Netlify ignores Next.js `rewrites()` config
+- `capture_exceptions` disabled because PostHog's own 400 errors (before rewrites deploy) could cascade into app failures
+- PostHog init wrapped in browser check and token null check for safety
+
+**Problems solved:**
+- **PostHog 400 errors in production:** Every `posthog.capture()` call (24 total across the app) returned 400 because Netlify doesn't apply Next.js `rewrites()`. Fixed with `netlify.toml` redirect rules.
+- **Potential app breakage from PostHog:** With `capture_exceptions: true`, PostHog intercepts unhandled exceptions. When PostHog itself fails (400), this could cause unexpected behavior. Disabled it.
+
+**Files changed:**
+- `netlify.toml` — new file (Netlify build + PostHog redirects)
+- `instrumentation-client.ts` — disabled capture_exceptions, added safety checks
